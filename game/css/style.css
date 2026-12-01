@@ -1,0 +1,48 @@
+/* NEON RIFT — page chrome. The game itself is one canvas; this file only
+   centres it on a black field and styles the control hint underneath. */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #030109;
+  overflow: hidden;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  font-family: "Segoe UI", Verdana, sans-serif;
+}
+
+#stage {
+  position: relative;
+  line-height: 0;
+}
+
+#game {
+  display: block;
+  width: min(100vw, calc(100vh * 1.6));
+  height: auto;
+  max-height: 100vh;
+  background: #05010f;
+  box-shadow: 0 0 60px rgba(34, 211, 238, 0.18), 0 0 120px rgba(232, 121, 249, 0.12);
+}
+
+#hint {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 10px;
+  text-align: center;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.55);
+  pointer-events: none;
+  line-height: 1.4;
+}
